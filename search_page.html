@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索页面</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .search-container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    .search-box {
+      width: 100%;
+      padding: 0.8rem;
+      border: 2px solid #0071e3;
+      border-radius: 9999px;
+      font-size: 1rem;
+      outline: none;
+    }
+    .search-box:focus {
+      box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.2);
+    }
+    .question-list {
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body class="font-sf bg-gray-100 min-h-screen flex items-center justify-center">
+  <div class="search-container">
+    <h1 class="text-3xl font-extrabold text-center text-apple-dark-gray mb-6">请进行您想问的问题</h1>
+    <input type="text" class="search-box" placeholder="输入您的问题...">
+    <ul class="question-list list-disc pl-6 space-y-2">
+      <li>iPhone 15 Pro 有哪些新功能？</li>
+      <li>Apple Watch Series 9 的电池续航如何？</li>
+      <li>iPad Pro 的性能表现怎么样？</li>
+    </ul>
+  </div>
+</body>
+</html>
